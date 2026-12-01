@@ -1,4 +1,4 @@
-// Package uniapp 是 Lemon Paperplane 的 uni-app 插件：识别 uni-app CLI 工程（Vue2 / Vue3）与 HBuilderX 工程，
+// Package uniapp 是 LemonPaperplane 的 uni-app 插件：识别 uni-app CLI 工程（Vue2 / Vue3）与 HBuilderX 工程，
 // 给 nodejs 插件提供脚本偏好与显示名（H5 开发默认），HBuilderX 工程通过 HBuilderX 命令行运行，
 // 以及「在微信开发者工具中打开」「在 HBuilderX 中打开」两个动作。
 package uniapp

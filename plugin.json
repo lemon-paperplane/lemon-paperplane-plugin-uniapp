@@ -2,7 +2,7 @@
   "id": "uniapp",
   "name": "%plugin.name%",
   "version": "0.1.0",
-  "vendor": "Lemon Paperplane",
+  "vendor": "LemonPaperplane",
   "description": "%plugin.description%",
   "icon": "icons/uniapp.svg",
   "license": "MIT",

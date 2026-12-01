@@ -1,4 +1,4 @@
-# Lemon Paperplane uni-app 插件
+# LemonPaperplane uni-app 插件
 
 - CLI 工程（依赖 `@dcloudio/vite-plugin-uni` 为 Vue 3，`@dcloudio/vue-cli-plugin-uni` 为 Vue 2）：通过 nodejs 插件运行，默认「H5 开发」（`dev:h5`），各平台脚本显示为「微信小程序 开发」等，`dev:custom` 不生成运行配置。认领 `src` 目录。
 - Vue 2 CLI 工程偏好 Node 16；在 Node 17+ 上预先提示 OpenSSL 旧版兼容。
